@@ -198,7 +198,7 @@ function boot() {
     live.load();
   }
   function paintLive(T, time, settled, zoom, ox, oy) {
-    if (!LOOPS.length) return;
+    if (!LOOPS.length || !ready) return;
     const seg = segs.find((s) => T <= s.t1) || segs[segs.length - 1];
     const here = seg.kind === "hold" && LOOPS.includes(seg.scene) ? seg.scene : 0;
     // 곧 도착할 장면의 영상을 미리 받아 둔다
