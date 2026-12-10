@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>등반 — 4등급에서 1등급까지 · 최우진</title>
+    <meta name="description" content="수학 강사 최우진의 이야기를 한 번의 비행으로 담은 스크롤 필름." />
+    <meta name="theme-color" content="#0b1116" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="등반 — 4등급에서 1등급까지" />
+    <meta property="og:description" content="수학 강사 최우진의 이야기를 한 번의 비행으로 담은 스크롤 필름." />
+    <meta property="og:image" content="https://choiwoojin1162.github.io/climb/og.jpg" />
+    <meta property="og:url" content="https://choiwoojin1162.github.io/climb/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230b1116'/%3E%3Cpath d='M5 24 13 11l4 6 3-4 7 11z' fill='%23e9b872'/%3E%3C/svg%3E" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@300;500;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+    <link rel="preload" as="image" href="/stills/k1.webp" />
+  </head>
+  <body>
+    <!-- 불러오는 동안 -->
+    <div id="loader" aria-hidden="true">
+      <p class="loader__word">등반</p>
+      <div class="loader__bar"><i></i></div>
+      <p class="loader__pct"><span>0</span>%</p>
+    </div>
+
+    <!-- 영상(낱장 이미지) 무대 -->
+    <div class="stage" aria-hidden="true">
+      <canvas id="film"></canvas>
+      <video id="live" muted playsinline loop preload="none" disablepictureinpicture tabindex="-1"></video>
+      <div class="shade"></div>
+      <div class="veil"></div>
+      <div class="grain"></div>
+      <div class="bars"></div>
+    </div>
+
+    <header class="top">
+      <a class="brand" href="#top" data-top>최우진<span>수학 · AI</span></a>
+      <button class="sound" type="button" aria-pressed="false" hidden>
+        <i aria-hidden="true"><b></b><b></b><b></b><b></b></i><span>소리 켜기</span>
+      </button>
+    </header>
+
+    <!-- 고도계: 등급이 4에서 1로 올라간다 -->
+    <aside class="alt" aria-hidden="true">
+      <p class="alt__label">등급</p>
+      <div class="alt__rail">
+        <i class="alt__fill"></i>
+        <i class="alt__dot"></i>
+        <span data-g="1">1</span><span data-g="2">2</span><span data-g="3">3</span><span data-g="4">4</span>
+      </div>
+      <p class="alt__now"><b>4</b><small>등급</small></p>
+    </aside>
+
+    <p class="chapter" aria-hidden="true"><b>01</b><i></i><span>방</span></p>
+
+    <main id="top" class="scenes">
+      <section class="scene scene--title" data-scene="0">
+        <p class="eyebrow">A SCROLL FILM</p>
+        <h1 class="title"><span>등</span><span>반</span></h1>
+        <p class="sub">4등급에서 1등급까지, 한 번의 비행</p>
+      </section>
+
+      <section class="scene scene--bl" data-scene="1">
+        <p class="num">01 — 방</p>
+        <h2><span class="line"><i>정석을 과목마다</i></span><span class="line"><i>서른 번 읽었습니다.</i></span></h2>
+        <p class="after"><span class="line"><i>수능은 <em>4등급</em>이었습니다.</i></span></p>
+      </section>
+
+      <section class="scene scene--bl" data-scene="2">
+        <p class="num">02 — 안개</p>
+        <h2><span class="line"><i>양이 부족한 게</i></span><span class="line"><i>아니었습니다.</i></span></h2>
+        <p class="after"><span class="line"><i>순서가 없었습니다.</i></span></p>
+      </section>
+
+      <section class="scene scene--signs" data-scene="3">
+        <p class="num">03 — 순서</p>
+        <ol class="signs">
+          <li><small>하나</small><b>목적 파악</b></li>
+          <li><small>둘</small><b>조건 분석</b></li>
+          <li><small>셋</small><b>공식 선택</b></li>
+        </ol>
+        <p class="after"><span class="line"><i>모든 문제를, 같은 순서로.</i></span></p>
+      </section>
+
+      <section class="scene scene--summit" data-scene="4">
+        <p class="num">04 — 정상</p>
+        <p class="big"><small>백분위</small><b data-count="98">98</b></p>
+        <p class="after"><span class="line"><i>2025학년도 수능 미적분 · 1등급</i></span></p>
+        <p class="after after--next"><span class="line"><i>한양대학교 기계공학부 수리논술 <em>최초 합격</em></i></span></p>
+      </section>
+
+      <section class="scene scene--end" data-scene="5">
+        <p class="num">05 — 지금</p>
+        <h2><span class="line"><i>지금은 수학과,</i></span><span class="line"><i>AI로 공부하는 법을 가르칩니다.</i></span></h2>
+        <p class="after"><span class="line"><i>수학 강사 최우진</i></span></p>
+        <p class="after after--next"><span class="line"><i>누적 수강생 약 <em>50명</em></i></span></p>
+        <a class="cta" href="https://choiwoojin1162.github.io/" target="_blank" rel="noopener">
+          <span>수업 자세히 보기</span><i aria-hidden="true">→</i>
+        </a>
+        <p class="credit">이 장면들은 모두 AI로 만들었습니다.</p>
+      </section>
+    </main>
+
+    <p class="hint" aria-hidden="true"><i></i><span>스크롤</span></p>
+
+    <!-- 스크롤 길이를 만드는 빈 구간 -->
+    <div id="track"></div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,9 @@
+node_modules
+dist
+# 제작 과정 자료(원본 영상·설명글·기획 문서)와 점검용 도구는 올리지 않는다
+gen
+docs
+m.html
+scripts/view.mjs
+scripts/probe.mjs
+scripts/shot.sh
